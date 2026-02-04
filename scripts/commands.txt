@@ -1,0 +1,19 @@
+** hadoop file structure **
+hdfs dfs -mkdir -p /user/datalake/bronze/edtech
+hdfs dfs -mkdir -p /user/datalake/silver/edtech  
+hdfs dfs -mkdir -p /user/datalake/gold/edtech
+
+hdfs dfs -mkdir -p /user/datalake/bronze/edtech/student_vle
+hdfs dfs -mkdir -p /user/datalake/bronze/edtech/vle  
+hdfs dfs -mkdir -p /user/datalake/bronze/edtech/student_assessment
+
+** load data into HDFS from Local project File system **
+
+hdfs dfs -put ~/Desktop/EdTech_ETL_pipeline/data/raw/studentVle.csv \
+  /user/datalake/bronze/edtech/student_vle/
+
+hdfs dfs -put ~/Desktop/EdTech_ETL_pipeline/data/raw/vle.csv \
+  /user/datalake/bronze/edtech/vle/
+
+hdfs dfs -put ~/Desktop/EdTech_ETL_pipeline/data/raw/studentAssessment.csv \
+  /user/datalake/bronze/edtech/student_assessment/
